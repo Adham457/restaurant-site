@@ -1,0 +1,37 @@
+/* Design brief — "لوحة منيو الشارع المصري": warm paper, deep ink, chickpea amber, molokhia green.
+   Contrast (computed against --paper #faf2e2):
+   ink #1e1608 15.8:1 · ink-soft #5a4a2e 7.7:1 · hot #b3260f 5.9:1
+   white on brand #14532d 9.1:1 · ink on accent #f0b310 9.4:1 · white on wa #0f7a3f 5.4:1 */
+
+@theme {
+  --font-sans: "Segoe UI", Tahoma, "Noto Kufi Arabic", "Geeza Pro", Arial, sans-serif;
+
+  --color-paper: #faf2e2;
+  --color-paper-deep: #f0e2c4;
+  --color-card: #fffcf4;
+  --color-ink: #1e1608;
+  --color-ink-soft: #5a4a2e;
+  --color-line: #dcc9a5;
+  --color-brand: #14532d;
+  --color-brand-soft: #e1ecdf;
+  --color-accent: #f0b310;
+  --color-accent-strong: #b78600;
+  --color-hot: #b3260f;
+  --color-wa: #0f7a3f;
+}
+
+:root {
+  --paper: #faf2e2;
+  --ink: #1e1608;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
